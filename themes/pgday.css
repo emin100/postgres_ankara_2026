@@ -1,0 +1,91 @@
+/* @theme pgday */
+
+@import "default";
+
+section {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: #000000;
+  background-image: url("assets/postgres-ankara-logo.png");
+  background-repeat: no-repeat;
+  background-position: top 18px right 24px;
+  background-size: 220px auto;
+  color: #f5f5f5;
+}
+
+h1,
+h2,
+h3 {
+  color: #ff4b2b;
+}
+
+a {
+  color: #ff7a61;
+}
+
+code {
+  font-family: "JetBrains Mono", "Menlo", monospace;
+  color: #ffcfbf;
+}
+
+pre code {
+  background: #111111;
+}
+
+table {
+  width: 100%;
+  color: #f5f5f5;
+  border-collapse: collapse;
+  border-color: #4f4f4f;
+  background: #0e0e0e;
+}
+
+thead th {
+  background: #1a1a1a;
+  color: #ffcfbf;
+}
+
+th,
+td {
+  border: 1px solid #4f4f4f;
+  background: #111111;
+  color: #f5f5f5;
+  text-align: center;
+  vertical-align: middle;
+}
+
+tbody tr:nth-child(even) td {
+  background: #171717;
+}
+
+blockquote {
+  border-left: 4px solid #ff4b2b;
+}
+
+strong {
+  color: #ffffff;
+}
+
+section.lead {
+  justify-content: center;
+  text-align: left;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  left: 24px;
+  bottom: 18px;
+  width: 120px;
+  height: 28px;
+  background: url("assets/sanstech-logo.png") no-repeat left bottom / contain;
+  opacity: 0.9;
+}
+
+section::after {
+  content: attr(data-marpit-pagination) " / " attr(data-marpit-pagination-total);
+  position: absolute;
+  right: 24px;
+  bottom: 18px;
+  font-size: 18px;
+  color: #d6d6d6;
+}
