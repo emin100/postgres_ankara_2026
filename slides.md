@@ -365,3 +365,12 @@ ORDER BY order_date;
 # Q&A
 
 Thank you!
+
+---
+
+# Stay Connected
+
+| LinkedIn | Presentation |
+|---|---|
+| ![width:220](https://api.qrserver.com/v1/create-qr-code/?size=320x320&data=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmehmet-emin-karakas) | ![width:220](https://api.qrserver.com/v1/create-qr-code/?size=320x320&data=https%3A%2F%2Fgithub.com%2Femin100%2Fpostgres_ankara_2026%2Freleases%2Ftag%2Flatest) |
+| <small>www.linkedin.com/in/mehmet-emin-karakas</small> | <small>github.com/emin100/postgres_ankara_2026/releases/tag/latest</small> |

@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "assets:copy": "mkdir -p dist/assets && cp -R assets/. dist/assets/",
-    "slides:pdf": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --pdf --allow-local-files -o dist/slides.pdf",
-    "slides:pptx": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --pptx --allow-local-files -o dist/slides.pptx",
-    "slides:html": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --html --allow-local-files -o dist/slides.html",
+    "slides:pdf": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --pdf --allow-local-files -o dist/postgres_ankara_2026.pdf",
+    "slides:pptx": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --pptx --allow-local-files -o dist/postgres_ankara_2026.pptx",
+    "slides:html": "npm run assets:copy && marp --no-stdin slides.md --theme-set themes/pgday.css --html --allow-local-files -o dist/postgres_ankara_2026.html",
     "slides:watch": "marp --no-stdin --server --watch slides.md --theme-set themes/pgday.css --html --allow-local-files"
   },
   "devDependencies": {
